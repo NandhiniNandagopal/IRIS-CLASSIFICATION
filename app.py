@@ -31,7 +31,7 @@ st.markdown(
         }
         .stButton>button {
             background: linear-gradient(90deg, #ff8a00, #e52e71);
-            color: white;
+            color: #c8a2c8;
             border-radius: 999px;
             padding: 0.6rem 2.5rem;
             border: 0px;
@@ -105,3 +105,4 @@ if st.button("🔍 Predict Species"):
     )
 else:
     st.info("Click **Predict Species** to see the model’s output.")
+
