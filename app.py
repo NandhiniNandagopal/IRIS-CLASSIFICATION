@@ -43,7 +43,7 @@ st.markdown(
         .result-box {
             padding: 1rem 1.5rem;
             border-radius: 0.8rem;
-            background-color: #ffffffdd;
+            background-color: #c8a2c8;
             border: 1px solid #e0e0f0;
         }
     </style>
@@ -105,4 +105,5 @@ if st.button("🔍 Predict Species"):
     )
 else:
     st.info("Click **Predict Species** to see the model’s output.")
+
 
