@@ -19,7 +19,7 @@ st.markdown(
         .title {
             font-size: 40px;
             font-weight: 800;
-            color: #3f3d56;
+            color: #c8a2c8;
             text-align: center;
             margin-bottom: 0.2rem;
         }
@@ -43,7 +43,7 @@ st.markdown(
         .result-box {
             padding: 1rem 1.5rem;
             border-radius: 0.8rem;
-            background-color: #c8a2c8;
+            background-color: #3f3d56;
             border: 1px solid #e0e0f0;
         }
     </style>
@@ -105,5 +105,6 @@ if st.button("🔍 Predict Species"):
     )
 else:
     st.info("Click **Predict Species** to see the model’s output.")
+
 
 
